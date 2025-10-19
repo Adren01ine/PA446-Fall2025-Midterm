@@ -1,0 +1,9 @@
+---
+title: "PA446 Midterm Exam"
+output: html_document
+date: "2025-10-18"
+---
+
+## Civic Problem: Food Wastage
+
+Food wastage is a significant civic problem with far-reaching implications for communities worldwide. In the United States alone, it is estimated that 30-40% of the food supply is wasted, which translates to approximately 133 billion pounds of food annually. This wastage occurs at various stages of the food supply chain, including production, processing, distribution, and consumption. The environmental impact of food wastage is profound, as decomposing food in landfills releases methane, a potent greenhouse gas that contributes to climate change. Economically, food wastage costs the U.S. an estimated $218 billion per year, encompassing the resources used to produce, transport, and dispose of uneaten food. Socially, food wastage exacerbates food insecurity, as millions of individuals and families struggle to access nutritious food. Addressing food wastage requires a multifaceted approach, including public awareness campaigns, policy interventions, and community-based initiatives to redistribute surplus food to those in need. By reducing food wastage, communities can mitigate environmental degradation, alleviate economic burdens, and promote food security, ultimately fostering more sustainable and equitable food systems.
